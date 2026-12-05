@@ -1,0 +1,19 @@
+# fieldservice-balance-protection-java
+
+> A Java field-service example for automatic recharge and follow-up email.
+
+## What this repository proves
+
+User outcome: Shows one balance decision with account recharge and email follow-up.
+Use case: field dispatch continuity
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseUrl="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: account.autorecharge.configure, email.send
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/fieldservice/BalanceProtectionServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
